@@ -25,13 +25,21 @@ winemag-data-130k-v2.csv
 TSLA.csv
 Example_Prediction.png
 auto_sales_data.csv
-# 14_final_project_development (2).ipynb
-15_review_and_presentation (2).ipynb
-# brief_seaborn.ipynb
 data.csv
-# notebooks/LSTM Stock Prediction.ipynb
 notebooks/stock_prediction_model.keras
-notebooks/final_project-v2.ipynb
 notebooks/final_project.ipynb
-notebooks/lam_dalinh_final_project.ipynb
 .vscode/
+notebooks/imu
+notebooks/t_unrun.ipynb
+notebooks/t_todo.ipynb
+notebooks/t_order.ipynb
+notebooks/t_nooutput.ipynb
+notebooks/t_nocells.ipynb
+notebooks/t_missing.ipynb
+notebooks/t_messy.ipynb
+notebooks/t_list.ipynb
+notebooks/t_complete.ipynb
+notebooks/t_broken.ipynb
+notebooks/weak_project.ipynb
+notebooks/good_project.ipynb
+notebooks/dirty_cafe_sales.csv
