@@ -27,7 +27,7 @@ Example_Prediction.png
 auto_sales_data.csv
 data.csv
 notebooks/stock_prediction_model.keras
-notebooks/final_project.ipynb
+# notebooks/final_project.ipynb
 .vscode/
 notebooks/imu
 notebooks/t_unrun.ipynb
@@ -42,4 +42,4 @@ notebooks/t_complete.ipynb
 notebooks/t_broken.ipynb
 notebooks/weak_project.ipynb
 notebooks/good_project.ipynb
-notebooks/dirty_cafe_sales.csv
+

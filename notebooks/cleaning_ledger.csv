@@ -1,0 +1,13 @@
+Step,Rows Remaining,Missing Values,Rows Removed,Missing Change
+Original Dataset,10000,6826,0,0
+Replace ERROR and UNKNOWN,10000,10082,0,3256
+Convert Data Types,10000,10082,0,0
+Recover Total Spent,10000,9620,0,-462
+Recover Quantity,10000,9179,0,-441
+Recover Price Per Unit,10000,8684,0,-495
+Fill Payment Method,10000,5506,0,-3178
+Fill Location,10000,1545,0,-3961
+Remove Duplicates,10000,1545,0,0
+Remove Unrecoverable Rows,8564,0,1436,-1545
+Validate Transactions,8564,0,0,0
+Review and Retain Outliers,8564,0,0,0
